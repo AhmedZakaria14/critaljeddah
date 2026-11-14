@@ -5,14 +5,14 @@ import { ArrowLeft, Clock3 } from 'lucide-react';
 import { blogPosts } from '@/lib/blog';
 
 export const metadata: Metadata = {
-  title: 'مدونة الحدادة والكريتال في جدة',
-  description: 'دليل شامل لأعمال الحدادة في جدة: أبواب الحديد والكريتال والشبابيك والدرابزين وورش التصنيع والتفصيل والتركيب والصيانة.',
-  twitter: { card: 'summary_large_image', title: 'مدونة الحدادة والكريتال في جدة', description: 'دليل أعمال الحدادة والتفصيل والتركيب والصيانة في جدة.', images: [blogPosts[0].image] },
+  title: 'مدونة الحدادة والكريتال في جدة | الموقع متاح للإيجار | +201010742430',
+  description: 'الموقع متاح للإيجار، للتواصل +201010742430. دليل شامل لأعمال الحدادة في جدة: أبواب الحديد والكريتال والشبابيك والدرابزين وورش التصنيع والتفصيل والتركيب والصيانة.',
+  twitter: { card: 'summary_large_image', title: 'مدونة الحدادة والكريتال في جدة | الموقع متاح للإيجار | +201010742430', description: 'الموقع متاح للإيجار، للتواصل +201010742430. دليل أعمال الحدادة والتفصيل والتركيب والصيانة في جدة.', images: [blogPosts[0].image] },
   keywords: ['مدونة حداد جدة', 'أعمال الحدادة بجدة', 'أبواب حديد جدة', 'حداد كريتال', 'ورش حدادة جدة'],
   alternates: { canonical: '/blog' },
   openGraph: {
-    title: 'مدونة الحدادة والكريتال في جدة',
-    description: 'مقالات متخصصة تساعدك على اختيار وتنفيذ وصيانة أعمال الحديد والكريتال في جدة.',
+    title: 'مدونة الحدادة والكريتال في جدة | الموقع متاح للإيجار | +201010742430',
+    description: 'الموقع متاح للإيجار، للتواصل +201010742430. مقالات متخصصة تساعدك على اختيار وتنفيذ وصيانة أعمال الحديد والكريتال في جدة.',
     url: '/blog',
     type: 'website',
     locale: 'ar_SA',
@@ -24,7 +24,7 @@ export default function BlogPage() {
   const collectionSchema = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: 'مدونة الحدادة والكريتال في جدة',
+    name: 'مدونة الحدادة والكريتال في جدة | الموقع متاح للإيجار | +201010742430',
     url: 'https://www.haddad-jeddah.com/blog',
     inLanguage: 'ar-SA',
     hasPart: blogPosts.map((post) => ({
@@ -44,7 +44,7 @@ export default function BlogPage() {
           <span className="mb-5 inline-flex rounded-full border border-amber-200 bg-amber-50 px-4 py-2 text-sm font-bold text-amber-800">
             دليل أعمال الحديد والكريتال
           </span>
-          <h1 className="mb-6 text-4xl font-extrabold leading-tight text-stone-900 md:text-6xl">مدونة حداد جدة</h1>
+          <h1 className="mb-6 text-4xl font-extrabold leading-tight text-stone-900 md:text-6xl">مدونة حداد جدة<span className="block mt-3 text-xl font-bold text-amber-700">الموقع متاح للإيجار</span></h1>
           <p className="mx-auto max-w-3xl text-lg leading-8 text-stone-600 md:text-xl">
             مقالات عملية تساعدك على فهم أنواع الأعمال الحديدية، واختيار التصميم والخامات، ومتابعة مراحل التصنيع والتركيب والصيانة.
           </p>

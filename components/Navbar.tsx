@@ -6,7 +6,7 @@ import Link from 'next/link';
 import { Phone, Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
 
-const phoneNumber = "0545334871";
+const phoneNumber = "+201010742430";
 const logoUrl = "/media/logo.png";
 
 export default function Navbar() {

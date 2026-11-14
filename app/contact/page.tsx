@@ -5,15 +5,15 @@ import ScrollReveal from '@/components/ScrollReveal';
 
 export const metadata: Metadata = pageMetadata("تواصل معنا | رقم حداد بجدة", "هل تبحث عن رقم حداد بجدة؟ تواصل معنا الآن للحصول على أفضل خدمات الحدادة والكريتال. اتصل الآن أو راسلنا عبر الواتساب لتفصيل الأبواب والشبابيك بأفضل الأسعار.", '/contact');
 
-const phoneNumber = "0545334871";
-const whatsappUrl = `https://wa.me/966545334871`;
+const phoneNumber = "+201010742430";
+const whatsappUrl = `https://wa.me/201010742430`;
 
 export default function ContactPage() {
   return (
     <div className="bg-stone-50 pb-24">
       <div className="bg-white py-20 border-b border-stone-200 text-center">
         <ScrollReveal className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="text-4xl md:text-5xl font-bold text-stone-900 mb-4">تواصل معنا</h1>
+          <h1 className="text-4xl md:text-5xl font-bold text-stone-900 mb-4">تواصل معنا<span className="block mt-3 text-xl font-bold text-amber-700">الموقع متاح للإيجار</span></h1>
           <p className="text-stone-500 text-lg max-w-2xl mx-auto">نحن هنا للإجابة على استفساراتكم وتلقي طلباتكم خلال أوقات العمل.</p>
         </ScrollReveal>
       </div>

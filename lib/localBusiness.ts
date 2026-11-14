@@ -4,8 +4,8 @@ export const localBusiness = {
   "@id": "https://www.haddad-jeddah.com/#localbusiness",
   "name": "حداد كريتال جدة",
   "url": "https://www.haddad-jeddah.com/",
-  "telephone": "+966545334871",
-  "description": "ورشة حدادة وكريتال في جدة متخصصة في تفصيل وتركيب الأبواب والشبابيك والدرابزين والمظلات والسواتر والأعمال الحديدية المخصصة.",
+  "telephone": "+201010742430",
+  "description": "الموقع متاح للإيجار للتواصل +201010742430. ورشة حدادة وكريتال في جدة متخصصة في تفصيل وتركيب الأبواب والشبابيك والدرابزين والمظلات والسواتر والأعمال الحديدية المخصصة.",
   "areaServed": {
     "@type": "City",
     "name": "جدة"
@@ -30,14 +30,14 @@ export const localBusiness = {
   },
   "contactPoint": {
     "@type": "ContactPoint",
-    "telephone": "+966545334871",
+    "telephone": "+201010742430",
     "contactType": "customer service",
     "availableLanguage": [
       "ar"
     ]
   },
   "sameAs": [
-    "https://wa.me/966545334871"
+    "https://wa.me/201010742430"
   ],
   "image": "https://www.haddad-jeddah.com/media/geometric-metal-gate.jpeg"
 };

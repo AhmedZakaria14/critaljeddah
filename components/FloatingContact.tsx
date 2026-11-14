@@ -1,7 +1,7 @@
 import { MessageCircle, Phone } from 'lucide-react';
 
-const phoneNumber = "0545334871";
-const whatsappUrl = `https://wa.me/966545334871`;
+const phoneNumber = "+201010742430";
+const whatsappUrl = `https://wa.me/201010742430`;
 
 export default function FloatingContact() {
   return (

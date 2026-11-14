@@ -14,7 +14,7 @@ export default function AboutPage() {
       {/* Page Header */}
       <div className="bg-stone-50 py-20 border-b border-stone-200">
         <ScrollReveal className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-          <h1 className="text-4xl md:text-5xl font-bold text-stone-900 mb-4">من نحن</h1>
+          <h1 className="text-4xl md:text-5xl font-bold text-stone-900 mb-4">من نحن<span className="block mt-3 text-xl font-bold text-amber-700">الموقع متاح للإيجار</span></h1>
           <p className="text-stone-500 text-lg max-w-2xl mx-auto">تعرف على مسيرتنا وخبراتنا في عالم الحدادة وتشكيل المعادن في المملكة العربية السعودية.</p>
         </ScrollReveal>
       </div>

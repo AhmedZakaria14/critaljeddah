@@ -38,7 +38,7 @@ export default function Home() {
               <h1 className="text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-extrabold text-stone-900 leading-[1.15] mb-8">
                 أفضل <span className="text-transparent bg-clip-text bg-gradient-to-l from-amber-500 to-amber-700">حداد بجدة</span><br />
                 <span className="text-stone-500 font-medium text-3xl sm:text-4xl lg:text-5xl mt-4 block">لأعمال الكريتال والحدادة</span>
-              </h1>
+              <span className="block mt-3 text-xl font-bold text-amber-700">الموقع متاح للإيجار</span></h1>
 
               <p className="text-lg md:text-xl text-stone-600 mb-12 leading-relaxed max-w-2xl">
                 معلم حداد بجدة لتفصيل وتركيب كافة أعمال الحدادة والكريتال. أبواب، شبابيك، مظلات، وسواتر بأعلى معايير الجودة وأفضل الأسعار لخدمتكم.

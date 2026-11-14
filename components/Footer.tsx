@@ -2,7 +2,7 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { MapPin, Phone } from 'lucide-react';
 
-const phoneNumber = "0545334871";
+const phoneNumber = "+201010742430";
 const logoUrl = "/media/logo.png";
 
 export default function Footer() {

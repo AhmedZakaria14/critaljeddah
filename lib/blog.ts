@@ -28,7 +28,11 @@ export type BlogPost = {
   sections: BlogSection[];
 };
 
-export const blogPosts = posts as BlogPost[];
+export const blogPosts = (posts as BlogPost[]).map((post) => ({
+  ...post,
+  title: `${post.title}${post.title.includes('+201010742430') ? '' : ' | +201010742430'} | الموقع متاح للإيجار`,
+  description: `الموقع متاح للإيجار، للتواصل +201010742430. ${post.description}`,
+}));
 
 export function getBlogPost(slug: string) {
   return blogPosts.find((post) => post.slug === decodeURIComponent(slug));

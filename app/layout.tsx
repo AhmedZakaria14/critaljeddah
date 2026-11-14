@@ -19,9 +19,9 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://www.haddad-jeddah.com'),
   title: {
     template: '%s | حداد كريتال بجدة',
-    default: 'حداد كريتال بجدة | أبواب، شبابيك، مظلات، سواتر وأعمال حدادة',
+    default: 'حداد كريتال بجدة | الموقع متاح للإيجار | +201010742430',
   },
-  description: 'أفضل معلم حداد كريتال في جدة. تنفيذ وتفصيل كافة أعمال الحدادة: أبواب كريتال، شبابيك، مظلات، سواتر، درابزين، برجولات، هناجر، وأعمال الليزر بدقة واحترافية عالية.',
+  description: 'الموقع متاح للإيجار، للتواصل +201010742430. أفضل معلم حداد كريتال في جدة. تنفيذ وتفصيل كافة أعمال الحدادة: أبواب كريتال، شبابيك، مظلات، سواتر، درابزين، برجولات، هناجر، وأعمال الليزر بدقة واحترافية عالية.',
   keywords: [
     'حداد',
     'حداد بجدة',
@@ -77,7 +77,7 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'ar_SA',
     url: 'https://www.haddad-jeddah.com',
-    title: 'حداد كريتال بجدة | أبواب وشبابيك وأعمال حدادة متكاملة',
+    title: 'حداد كريتال بجدة | الموقع متاح للإيجار | +201010742430',
     description: 'أفضل معلم حداد كريتال في جدة. تنفيذ وتفصيل كافة أعمال الحدادة: أبواب كريتال، شبابيك، مظلات، سواتر، درابزين، وبرجولات بأعلى جودة وأفضل الأسعار.',
     siteName: 'حداد كريتال بجدة',
     images: [
@@ -91,7 +91,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'حداد كريتال بجدة | أبواب وشبابيك',
+    title: 'حداد كريتال بجدة | الموقع متاح للإيجار | +201010742430',
     description: 'أفضل معلم حداد كريتال في جدة لجميع أعمال الحدادة والأبواب والشبابيك والمظلات والسواتر.',
     images: [logoUrl],
   },
@@ -123,6 +123,7 @@ export default function RootLayout({children}: {children: React.ReactNode}) {
         <a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:right-2 focus:z-[100] focus:bg-white focus:p-4">انتقل إلى المحتوى</a>
         <Navbar />
         <main id="main-content" className="min-h-screen pt-24">
+          <div className="bg-amber-100 px-4 py-3 text-center font-bold text-stone-900">الموقع متاح للإيجار — للتواصل <a href="tel:+201010742430" dir="ltr" className="underline">+20 10 10742430</a></div>
           {children}
         </main>
         <Footer />
