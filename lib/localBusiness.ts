@@ -7,7 +7,7 @@ export const localBusiness = {
   "name": "حداد كريتال جدة",
   "url": "https://www.haddad-jeddah.com/",
   "telephone": internationalPhoneNumber,
-  "description": `الموقع متاح للإيجار للتواصل ${phoneNumber}. ورشة حدادة وكريتال في جدة متخصصة في تفصيل وتركيب الأبواب والشبابيك والدرابزين والمظلات والسواتر والأعمال الحديدية المخصصة.`,
+  "description": `للتواصل ${phoneNumber}. ورشة حدادة وكريتال في جدة متخصصة في تفصيل وتركيب الأبواب والشبابيك والدرابزين والمظلات والسواتر والأعمال الحديدية المخصصة.`,
   "areaServed": {
     "@type": "City",
     "name": "جدة"

@@ -5,17 +5,17 @@ import { ArrowLeft, Clock3 } from 'lucide-react';
 import { blogPosts } from '@/lib/blog';
 import { phoneNumber } from '@/lib/contact';
 
-const blogTitle = `مدونة الحدادة والكريتال في جدة | الموقع متاح للإيجار | ${phoneNumber}`;
+const blogTitle = `مدونة الحدادة والكريتال في جدة | ${phoneNumber}`;
 
 export const metadata: Metadata = {
   title: blogTitle,
-  description: `الموقع متاح للإيجار، للتواصل ${phoneNumber}. دليل شامل لأعمال الحدادة في جدة: أبواب الحديد والكريتال والشبابيك والدرابزين وورش التصنيع والتفصيل والتركيب والصيانة.`,
-  twitter: { card: 'summary_large_image', title: blogTitle, description: `الموقع متاح للإيجار، للتواصل ${phoneNumber}. دليل أعمال الحدادة والتفصيل والتركيب والصيانة في جدة.`, images: [blogPosts[0].image] },
+  description: `للتواصل ${phoneNumber}. دليل شامل لأعمال الحدادة في جدة: أبواب الحديد والكريتال والشبابيك والدرابزين وورش التصنيع والتفصيل والتركيب والصيانة.`,
+  twitter: { card: 'summary_large_image', title: blogTitle, description: `للتواصل ${phoneNumber}. دليل أعمال الحدادة والتفصيل والتركيب والصيانة في جدة.`, images: [blogPosts[0].image] },
   keywords: ['مدونة حداد جدة', 'أعمال الحدادة بجدة', 'أبواب حديد جدة', 'حداد كريتال', 'ورش حدادة جدة'],
   alternates: { canonical: '/blog' },
   openGraph: {
     title: blogTitle,
-    description: `الموقع متاح للإيجار، للتواصل ${phoneNumber}. مقالات متخصصة تساعدك على اختيار وتنفيذ وصيانة أعمال الحديد والكريتال في جدة.`,
+    description: `للتواصل ${phoneNumber}. مقالات متخصصة تساعدك على اختيار وتنفيذ وصيانة أعمال الحديد والكريتال في جدة.`,
     url: '/blog',
     type: 'website',
     locale: 'ar_SA',
@@ -47,7 +47,7 @@ export default function BlogPage() {
           <span className="mb-5 inline-flex rounded-full border border-amber-200 bg-amber-50 px-4 py-2 text-sm font-bold text-amber-800">
             دليل أعمال الحديد والكريتال
           </span>
-          <h1 className="mb-6 text-4xl font-extrabold leading-tight text-stone-900 md:text-6xl">مدونة حداد جدة<span className="block mt-3 text-xl font-bold text-amber-700">الموقع متاح للإيجار</span></h1>
+          <h1 className="mb-6 text-4xl font-extrabold leading-tight text-stone-900 md:text-6xl">مدونة حداد جدة</h1>
           <p className="mx-auto max-w-3xl text-lg leading-8 text-stone-600 md:text-xl">
             مقالات عملية تساعدك على فهم أنواع الأعمال الحديدية، واختيار التصميم والخامات، ومتابعة مراحل التصنيع والتركيب والصيانة.
           </p>

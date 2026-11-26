@@ -11,7 +11,7 @@ export default function ContactPage() {
     <div className="bg-stone-50 pb-24">
       <div className="bg-white py-20 border-b border-stone-200 text-center">
         <ScrollReveal className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <h1 className="text-4xl md:text-5xl font-bold text-stone-900 mb-4">تواصل معنا<span className="block mt-3 text-xl font-bold text-amber-700">الموقع متاح للإيجار</span></h1>
+          <h1 className="text-4xl md:text-5xl font-bold text-stone-900 mb-4">تواصل معنا</h1>
           <p className="text-stone-500 text-lg max-w-2xl mx-auto">نحن هنا للإجابة على استفساراتكم وتلقي طلباتكم خلال أوقات العمل.</p>
         </ScrollReveal>
       </div>

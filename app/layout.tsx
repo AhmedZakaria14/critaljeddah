@@ -6,7 +6,7 @@ import './globals.css';
 import Navbar from '@/components/Navbar';
 import Footer from '@/components/Footer';
 import FloatingContact from '@/components/FloatingContact';
-import { phoneNumber, phoneUrl } from '@/lib/contact';
+import { phoneNumber } from '@/lib/contact';
 
 const tajawal = Tajawal({
   subsets: ['arabic'],
@@ -20,9 +20,9 @@ export const metadata: Metadata = {
   metadataBase: new URL('https://www.haddad-jeddah.com'),
   title: {
     template: '%s | حداد كريتال بجدة',
-    default: `حداد كريتال بجدة | الموقع متاح للإيجار | ${phoneNumber}`,
+    default: `حداد كريتال بجدة | ${phoneNumber}`,
   },
-  description: `الموقع متاح للإيجار، للتواصل ${phoneNumber}. أفضل معلم حداد كريتال في جدة. تنفيذ وتفصيل كافة أعمال الحدادة: أبواب كريتال، شبابيك، مظلات، سواتر، درابزين، برجولات، هناجر، وأعمال الليزر بدقة واحترافية عالية.`,
+  description: `للتواصل ${phoneNumber}. أفضل معلم حداد كريتال في جدة. تنفيذ وتفصيل كافة أعمال الحدادة: أبواب كريتال، شبابيك، مظلات، سواتر، درابزين، برجولات، هناجر، وأعمال الليزر بدقة واحترافية عالية.`,
   keywords: [
     'حداد',
     'حداد بجدة',
@@ -78,7 +78,7 @@ export const metadata: Metadata = {
     type: 'website',
     locale: 'ar_SA',
     url: 'https://www.haddad-jeddah.com',
-    title: `حداد كريتال بجدة | الموقع متاح للإيجار | ${phoneNumber}`,
+    title: `حداد كريتال بجدة | ${phoneNumber}`,
     description: 'أفضل معلم حداد كريتال في جدة. تنفيذ وتفصيل كافة أعمال الحدادة: أبواب كريتال، شبابيك، مظلات، سواتر، درابزين، وبرجولات بأعلى جودة وأفضل الأسعار.',
     siteName: 'حداد كريتال بجدة',
     images: [
@@ -92,7 +92,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: `حداد كريتال بجدة | الموقع متاح للإيجار | ${phoneNumber}`,
+    title: `حداد كريتال بجدة | ${phoneNumber}`,
     description: 'أفضل معلم حداد كريتال في جدة لجميع أعمال الحدادة والأبواب والشبابيك والمظلات والسواتر.',
     images: [logoUrl],
   },
@@ -124,7 +124,6 @@ export default function RootLayout({children}: {children: React.ReactNode}) {
         <a href="#main-content" className="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:right-2 focus:z-[100] focus:bg-white focus:p-4">انتقل إلى المحتوى</a>
         <Navbar />
         <main id="main-content" className="min-h-screen pt-24">
-          <div className="bg-amber-100 px-4 py-3 text-center font-bold text-stone-900">الموقع متاح للإيجار — للتواصل <a href={phoneUrl} dir="ltr" className="underline">{phoneNumber}</a></div>
           {children}
         </main>
         <Footer />

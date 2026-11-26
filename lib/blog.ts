@@ -31,8 +31,8 @@ export type BlogPost = {
 
 export const blogPosts = (posts as BlogPost[]).map((post) => ({
   ...post,
-  title: `${post.title}${post.title.includes(phoneNumber) ? '' : ` | ${phoneNumber}`} | الموقع متاح للإيجار`,
-  description: `الموقع متاح للإيجار، للتواصل ${phoneNumber}. ${post.description}`,
+  title: `${post.title}${post.title.includes(phoneNumber) ? '' : ` | ${phoneNumber}`}`,
+  description: `للتواصل ${phoneNumber}. ${post.description}`,
 }));
 
 export function getBlogPost(slug: string) {
