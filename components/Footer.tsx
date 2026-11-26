@@ -1,8 +1,8 @@
 import Image from 'next/image';
 import Link from 'next/link';
 import { MapPin, Phone } from 'lucide-react';
+import { phoneNumber, phoneUrl } from '@/lib/contact';
 
-const phoneNumber = "+201010742430";
 const logoUrl = "/media/logo.png";
 
 export default function Footer() {
@@ -41,7 +41,7 @@ export default function Footer() {
                 <span>المملكة العربية السعودية، جدة</span>
               </li>
               <li>
-                <a href={`tel:${phoneNumber}`} className="flex items-center gap-3 hover:text-amber-400 transition-colors" dir="ltr">
+                <a href={phoneUrl} className="flex items-center gap-3 hover:text-amber-400 transition-colors" dir="ltr">
                   <Phone size={18} className="text-amber-500" />
                   <span>{phoneNumber}</span>
                 </a>

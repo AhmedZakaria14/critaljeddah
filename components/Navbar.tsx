@@ -5,8 +5,8 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { Phone, Menu, X } from 'lucide-react';
 import { motion, AnimatePresence } from 'motion/react';
+import { phoneNumber, phoneUrl } from '@/lib/contact';
 
-const phoneNumber = "+201010742430";
 const logoUrl = "/media/logo.png";
 
 export default function Navbar() {
@@ -46,7 +46,7 @@ export default function Navbar() {
 
             <div className="flex items-center gap-4">
               <a
-                href={`tel:${phoneNumber}`}
+                href={phoneUrl}
                 className="hidden xl:flex items-center gap-3 bg-stone-100 border border-stone-200 text-stone-800 px-6 py-3 rounded-full font-bold hover:bg-white hover:border-amber-200 transition-all shadow-sm hover:shadow-md group"
               >
                 <div className="w-8 h-8 rounded-full bg-amber-100 flex items-center justify-center text-amber-600 group-hover:bg-amber-600 group-hover:text-white transition-colors">
@@ -93,7 +93,7 @@ export default function Navbar() {
 
               <div className="mt-8">
                 <a
-                  href={`tel:${phoneNumber}`}
+                  href={phoneUrl}
                   className="flex items-center justify-center gap-3 bg-amber-50 border border-amber-200 text-stone-800 px-6 py-4 rounded-full font-bold hover:bg-amber-100 transition-all"
                 >
                   <div className="w-8 h-8 rounded-full bg-white flex items-center justify-center text-amber-600">

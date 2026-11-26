@@ -4,6 +4,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { CalendarDays, ChevronLeft, Clock3, Phone } from 'lucide-react';
 import ArticleBody from '@/components/ArticleBody';
+import { phoneNumber, phoneUrl } from '@/lib/contact';
 import { blogPosts, createSectionId, getBlogPost, getFaqItems } from '@/lib/blog';
 
 type PageProps = { params: Promise<{ slug: string }> };
@@ -135,8 +136,8 @@ export default async function BlogArticlePage({ params }: PageProps) {
             <div className="mt-12 rounded-3xl bg-stone-900 p-8 text-center text-white sm:p-10">
               <h2 className="mb-4 text-3xl font-extrabold">هل تحتاج إلى تنفيذ عمل حديدي في جدة؟</h2>
               <p className="mx-auto mb-7 max-w-2xl text-lg leading-8 text-stone-300">تواصل معنا لمعاينة الموقع ومناقشة المقاسات والتصميم والخامات المناسبة لاحتياجك.</p>
-              <a href="tel:+201010742430" className="inline-flex items-center gap-3 rounded-full bg-amber-500 px-7 py-4 text-lg font-bold text-stone-950 transition hover:bg-amber-400">
-                <Phone size={20} /> <span dir="ltr">+201010742430</span>
+              <a href={phoneUrl} className="inline-flex items-center gap-3 rounded-full bg-amber-500 px-7 py-4 text-lg font-bold text-stone-950 transition hover:bg-amber-400">
+                <Phone size={20} /> <span dir="ltr">{phoneNumber}</span>
               </a>
             </div>
           </div>

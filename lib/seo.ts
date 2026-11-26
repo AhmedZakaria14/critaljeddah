@@ -1,8 +1,9 @@
 import type { Metadata } from 'next';
+import { phoneNumber } from '@/lib/contact';
 export const SITE_URL = 'https://www.haddad-jeddah.com';
 export function pageMetadata(title: string, description: string, path: string): Metadata {
-  title = `${title} | الموقع متاح للإيجار | +201010742430`;
-  description = `الموقع متاح للإيجار، للتواصل +201010742430. ${description}`;
+  title = `${title} | الموقع متاح للإيجار | ${phoneNumber}`;
+  description = `الموقع متاح للإيجار، للتواصل ${phoneNumber}. ${description}`;
   return {
     title: { absolute: title }, description,
     alternates: { canonical: `${SITE_URL}${path}` },

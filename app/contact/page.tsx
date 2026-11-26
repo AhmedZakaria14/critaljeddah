@@ -2,11 +2,9 @@ import { pageMetadata } from '@/lib/seo';
 import { Metadata } from 'next';
 import { MapPin, Phone, MessageCircle, Clock } from 'lucide-react';
 import ScrollReveal from '@/components/ScrollReveal';
+import { phoneNumber, phoneUrl, whatsappUrl } from '@/lib/contact';
 
 export const metadata: Metadata = pageMetadata("تواصل معنا | رقم حداد بجدة", "هل تبحث عن رقم حداد بجدة؟ تواصل معنا الآن للحصول على أفضل خدمات الحدادة والكريتال. اتصل الآن أو راسلنا عبر الواتساب لتفصيل الأبواب والشبابيك بأفضل الأسعار.", '/contact');
-
-const phoneNumber = "+201010742430";
-const whatsappUrl = `https://wa.me/201010742430`;
 
 export default function ContactPage() {
   return (
@@ -36,7 +34,7 @@ export default function ContactPage() {
                   <div>
                     <h3 className="text-xl font-bold text-stone-900 mb-2">رقم الجوال</h3>
                     <p className="text-stone-500 mb-2">للاتصال المباشر وطلب الاستشارات المجانية</p>
-                    <a href={`tel:${phoneNumber}`} className="text-2xl font-bold text-amber-600" dir="ltr">{phoneNumber}</a>
+                    <a href={phoneUrl} className="text-2xl font-bold text-amber-600" dir="ltr">{phoneNumber}</a>
                   </div>
                 </div>
               </ScrollReveal>
@@ -92,7 +90,7 @@ export default function ContactPage() {
                </p>
 
                <a
-                  href={`tel:${phoneNumber}`}
+                  href={phoneUrl}
                   className="inline-flex justify-center items-center gap-3 bg-amber-500 text-stone-900 px-8 py-5 rounded-2xl font-bold text-xl transition-all hover:bg-amber-400 hover:scale-105 mb-4 w-full"
                 >
                   <Phone size={24} />

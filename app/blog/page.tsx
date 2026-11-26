@@ -3,16 +3,19 @@ import Image from 'next/image';
 import Link from 'next/link';
 import { ArrowLeft, Clock3 } from 'lucide-react';
 import { blogPosts } from '@/lib/blog';
+import { phoneNumber } from '@/lib/contact';
+
+const blogTitle = `مدونة الحدادة والكريتال في جدة | الموقع متاح للإيجار | ${phoneNumber}`;
 
 export const metadata: Metadata = {
-  title: 'مدونة الحدادة والكريتال في جدة | الموقع متاح للإيجار | +201010742430',
-  description: 'الموقع متاح للإيجار، للتواصل +201010742430. دليل شامل لأعمال الحدادة في جدة: أبواب الحديد والكريتال والشبابيك والدرابزين وورش التصنيع والتفصيل والتركيب والصيانة.',
-  twitter: { card: 'summary_large_image', title: 'مدونة الحدادة والكريتال في جدة | الموقع متاح للإيجار | +201010742430', description: 'الموقع متاح للإيجار، للتواصل +201010742430. دليل أعمال الحدادة والتفصيل والتركيب والصيانة في جدة.', images: [blogPosts[0].image] },
+  title: blogTitle,
+  description: `الموقع متاح للإيجار، للتواصل ${phoneNumber}. دليل شامل لأعمال الحدادة في جدة: أبواب الحديد والكريتال والشبابيك والدرابزين وورش التصنيع والتفصيل والتركيب والصيانة.`,
+  twitter: { card: 'summary_large_image', title: blogTitle, description: `الموقع متاح للإيجار، للتواصل ${phoneNumber}. دليل أعمال الحدادة والتفصيل والتركيب والصيانة في جدة.`, images: [blogPosts[0].image] },
   keywords: ['مدونة حداد جدة', 'أعمال الحدادة بجدة', 'أبواب حديد جدة', 'حداد كريتال', 'ورش حدادة جدة'],
   alternates: { canonical: '/blog' },
   openGraph: {
-    title: 'مدونة الحدادة والكريتال في جدة | الموقع متاح للإيجار | +201010742430',
-    description: 'الموقع متاح للإيجار، للتواصل +201010742430. مقالات متخصصة تساعدك على اختيار وتنفيذ وصيانة أعمال الحديد والكريتال في جدة.',
+    title: blogTitle,
+    description: `الموقع متاح للإيجار، للتواصل ${phoneNumber}. مقالات متخصصة تساعدك على اختيار وتنفيذ وصيانة أعمال الحديد والكريتال في جدة.`,
     url: '/blog',
     type: 'website',
     locale: 'ar_SA',
@@ -24,7 +27,7 @@ export default function BlogPage() {
   const collectionSchema = {
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',
-    name: 'مدونة الحدادة والكريتال في جدة | الموقع متاح للإيجار | +201010742430',
+    name: blogTitle,
     url: 'https://www.haddad-jeddah.com/blog',
     inLanguage: 'ar-SA',
     hasPart: blogPosts.map((post) => ({

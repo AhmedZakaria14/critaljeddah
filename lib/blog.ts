@@ -1,4 +1,5 @@
 import posts from '@/data/blog-posts.json';
+import { phoneNumber } from '@/lib/contact';
 
 export type BlogBlock =
   | { type: 'paragraph'; text: string; parts?: BlogTextPart[] }
@@ -30,8 +31,8 @@ export type BlogPost = {
 
 export const blogPosts = (posts as BlogPost[]).map((post) => ({
   ...post,
-  title: `${post.title}${post.title.includes('+201010742430') ? '' : ' | +201010742430'} | الموقع متاح للإيجار`,
-  description: `الموقع متاح للإيجار، للتواصل +201010742430. ${post.description}`,
+  title: `${post.title}${post.title.includes(phoneNumber) ? '' : ` | ${phoneNumber}`} | الموقع متاح للإيجار`,
+  description: `الموقع متاح للإيجار، للتواصل ${phoneNumber}. ${post.description}`,
 }));
 
 export function getBlogPost(slug: string) {

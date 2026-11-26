@@ -1,3 +1,5 @@
+import { phoneNumber, phoneUrl, whatsappUrl } from '@/lib/contact';
+
 const items = [
   {
     "question": "ما الخدمات التي يقدمها حداد كريتال جدة؟",
@@ -17,7 +19,7 @@ const items = [
   },
   {
     "question": "كيف أتواصل لطلب استشارة أو عرض سعر؟",
-    "answer": "يمكن الاتصال على +201010742430 أو مراسلتنا عبر واتساب."
+    "answer": `يمكن الاتصال على ${phoneNumber} أو مراسلتنا عبر واتساب.`
   }
 ];
 export default function ServiceFAQ() {
@@ -28,7 +30,7 @@ export default function ServiceFAQ() {
      <h2 className="text-2xl sm:text-3xl font-bold mb-8">الأسئلة الشائعة عن خدمات الحدادة والكريتال في جدة</h2>
      {items.map((item, index) => <details key={item.question} className="border-b border-stone-200 py-4">
        <summary className="cursor-pointer font-bold py-2 leading-relaxed">{item.question}</summary>
-       <p className="pt-3 leading-8 text-stone-700">{index === items.length - 1 ? <>يمكن الاتصال على <a className="underline" href="tel:+201010742430"><bdi>+201010742430</bdi></a> أو مراسلتنا عبر <a className="underline" href="https://wa.me/201010742430">واتساب</a>.</> : item.answer}</p>
+       <p className="pt-3 leading-8 text-stone-700">{index === items.length - 1 ? <>يمكن الاتصال على <a className="underline" href={phoneUrl}><bdi>{phoneNumber}</bdi></a> أو مراسلتنا عبر <a className="underline" href={whatsappUrl}>واتساب</a>.</> : item.answer}</p>
      </details>)}
    </div>
  </section>;
