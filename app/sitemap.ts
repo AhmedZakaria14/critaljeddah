@@ -3,7 +3,7 @@ import { blogPosts } from '@/lib/blog';
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = 'https://www.haddad-jeddah.com';
-  const contactUpdate = new Date('2026-11-27');
+  const contactUpdate = new Date('2026-12-07');
   const latestArticleUpdate = blogPosts.reduce(
     (latest, post) => post.modifiedAt > latest ? post.modifiedAt : latest,
     '2026-08-18',
